@@ -28,6 +28,8 @@ Keep evidence and interpretation distinct. Surface conflicting information and m
 
 ## Evaluation and demonstration
 
+[Run the synthetic decision-review demonstration](demo/README.md). Six deterministic logic assertions passed during authoring. The example preserves conflicting reviewer perspectives and applies an explicit human-review gate. The reviewers are simulated, not live LLM agents.
+
 A sanitized example should show a public research question, dated source evidence, conflicting interpretations and how a human reviewer resolves uncertainty. No accuracy metrics, performance results or public interactive dashboard are claimed here.
 
 ## My role
