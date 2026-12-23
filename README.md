@@ -1,39 +1,27 @@
 # The Inversion | AI, Economics and Human Judgment
 
-**Status:** Public research and writing; private supporting research software.
+The Inversion explores what happens when AI makes answers abundant and the value of human judgment increases. Alongside the writing, I have developed a private investment research and decision-support application that puts this question into practice.
 
-[Connect with Jeff on LinkedIn](https://www.linkedin.com/in/jeffeyet/)
+## What I am building
 
-## Problem
+A local research dashboard that compares eleven equity sectors, tracks company valuations, monitors issuer announcements and filings, and organizes independent analytical reviews. The application supports human research decisions; it does not place trades.
 
-When AI makes answers abundant, organizations still need to decide which questions matter, what evidence to trust and who is accountable for decisions. The Inversion explores the economics of that change and how it affects organizational design.
-
-## Applied research project
-
-A related private research application uses specialized research workflows, evidence tracking and independent analytical reviews to support human judgment. It includes a local dashboard, source monitoring, comparison views, tests and reporting. It does not execute trades or autonomously make consequential decisions.
+The system uses a Python controller and OpenClaw research agents. Research specialists collect evidence, independent reviewers assess competing interpretations, and a CIO role synthesizes their conclusions. The dashboard separates market data, model assumptions and decisions.
 
 ```mermaid
 flowchart LR
-  A[Research question] --> B[Specialized research]
-  B --> C[Evidence and competing interpretations]
-  C --> D[Human review]
-  D --> E[Research output]
+  A[Market and company evidence] --> B[Research specialists]
+  B --> C[Independent reviews]
+  C --> D[CIO synthesis]
+  D --> E[Dashboard and human review]
 ```
 
-The diagram illustrates the intended decision-support workflow; it does not disclose private configuration, financial positions or deployment details.
+## Project development
 
-## Engineering decisions
-
-Keep evidence and interpretation distinct. Surface conflicting information and missing sources. Bound agent context and costs. Preserve the decision maker's responsibility for verification.
-
-## Evaluation and demonstration
-
-[Run the synthetic decision-review demonstration](demo/README.md). Six deterministic logic assertions passed during authoring. The example preserves conflicting reviewer perspectives and applies an explicit human-review gate. The reviewers are simulated, not live LLM agents.
-
-A sanitized example should show a public research question, dated source evidence, conflicting interpretations and how a human reviewer resolves uncertainty. No accuracy metrics, performance results or public interactive dashboard are claimed here.
+[Read the actual project history and working requirements](case-study/README.md). The case study traces the documented December 20 product requirements to the December 23 repository publication and the existing validation workflow. It does not include a fabricated agent debate or invented performance results.
 
 ## My role
 
-Jeff Eyet develops the research questions, writes the public analysis and leads the applied research project. Individual software contributions should be credited when the implementation is published.
+I define the research question, requirements and decision criteria, direct development and review the output. The software is AI-assisted; this portfolio does not claim sole authorship of every component.
 
-[Jeff Eyet's GitHub portfolio](https://github.com/jeffeyet) · [LinkedIn](https://www.linkedin.com/in/jeffeyet/)
+[Jeff Eyet](https://github.com/jeffeyet) · [LinkedIn](https://www.linkedin.com/in/jeffeyet/)
